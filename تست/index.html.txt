@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>اپلیکیشن شما — سریع، ساده، امن</title>
+  <meta name="description" content="اپلیکیشن شما؛ همراه هوشمند برای مدیریت روزمره. دانلود، ویژگی‌ها و خبرنامه." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <!-- فونت اختیاری: اگر اینترنت/مجوز ندارید، این سه خط را حذف کنید -->
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#" aria-label="لوگوی اپلیکیشن">
+        <span class="brand-mark">◎</span>
+        <span class="brand-name">AppName</span>
+      </a>
+      <nav class="nav">
+        <a href="#features">ویژگی‌ها</a>
+        <a href="#screens">اسکرین‌شات‌ها</a>
+        <a href="#signup" class="btn btn--ghost">خبرنامه</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>همراه هوشمند برای روزهای پرمشغله</h1>
+          <p class="lead">
+            با AppName کارهایت را سریع‌تر مدیریت کن، تمرکزت را حفظ کن و از روزت جلو بیفت.
+          </p>
+          <div class="cta">
+            <a href="#" class="btn btn--primary" aria-label="دانلود از گوگل‌پلی">دانلود اندروید</a>
+            <a href="#" class="btn btn--dark" aria-label="دانلود از اپ‌استور">دانلود iOS</a>
+          </div>
+          <ul class="trust">
+            <li><strong>+50K</strong> دانلود</li>
+            <li><strong>4.8/5</strong> امتیاز</li>
+            <li><strong>+120</strong> نظر مثبت</li>
+          </ul>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="phone-mock">
+            <div class="status-bar"></div>
+            <div class="screen">
+              <div class="widget">
+                <div class="dot"></div>
+                <div class="lines"></div>
+              </div>
+              <div class="widget">
+                <div class="dot"></div>
+                <div class="lines"></div>
+              </div>
+              <div class="widget">
+                <div class="dot"></div>
+                <div class="lines"></div>
+              </div>
+            </div>
+          </div>
+          <div class="glow"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="section">
+      <div class="container">
+        <h2 class="section-title">چرا AppName؟</h2>
+        <div class="features-grid">
+          <article class="feature">
+            <div class="icon" aria-hidden="true">
+              <!-- آیکن SVG -->
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M12 2a10 10 0 1 0 10 10A10.011 10.011 0 0 0 12 2Zm1 14h-2v-6h2Zm0-8h-2V6h2Z"/></svg>
+            </div>
+            <h3>سریع و روان</h3>
+            <p>رابط کاربری بهینه و سبک برای عملکرد بی‌نقص روی اکثر دستگاه‌ها.</p>
+          </article>
+          <article class="feature">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M12 1 3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5ZM12 21c-3.86-1.06-7-5.41-7-10V6.3l7-3.11 7 3.11V11c0 4.59-3.14 8.94-7 10Z"/><path d="M11 14h2v2h-2zm0-8h2v6h-2z"/></svg>
+            </div>
+            <h3>امنیت جدی</h3>
+            <p>رمزنگاری داده‌ها و احراز هویت چندمرحله‌ای برای آرامش خیال.</p>
+          </article>
+          <article class="feature">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M3 13h8V3H3Zm0 8h8v-6H3Zm10 0h8V11h-8Zm0-18v6h8V3Z"/></svg>
+            </div>
+            <h3>همه‌چیز یک‌جا</h3>
+            <p>تقویم، یادآور، یادداشت‌ها و همکاری تیمی در یک اپ ساده.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Screenshots (placeholders) -->
+    <section id="screens" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">نگاهی به اپ</h2>
+        <div class="screens-grid">
+          <figure class="shot">
+            <div class="shot-box" aria-label="اسکرین: داشبورد"></div>
+            <figcaption>داشبورد</figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="shot-box" aria-label="اسکرین: وظایف"></div>
+            <figcaption>وظایف</figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="shot-box" aria-label="اسکرین: تقویم"></div>
+            <figcaption>تقویم</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Signup -->
+    <section id="signup" class="section">
+      <div class="container signup-wrap">
+        <div>
+          <h2 class="section-title">اولین نفر از آپدیت‌ها باخبر شو</h2>
+          <p class="muted">ایمیلت رو وارد کن تا لینک دانلود و تخفیف ویژه دریافت کنی.</p>
+        </div>
+        <form id="signup-form" class="signup-form" novalidate>
+          <label class="visually-hidden" for="email">ایمیل</label>
+          <input type="email" id="email" name="email" required placeholder="ایمیل شما" autocomplete="email" />
+          <button class="btn btn--primary" type="submit">عضویت</button>
+          <p id="form-msg" class="form-msg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="foot-brand">
+        <span class="brand-mark">◎</span><span class="brand-name">AppName</span>
+        <p class="muted small">© 2025 همه حقوق محفوظ است.</p>
+      </div>
+      <nav class="foot-nav">
+        <a href="#features">ویژگی‌ها</a>
+        <a href="#screens">اسکرین‌شات‌ها</a>
+        <a href="#signup">خبرنامه</a>
+      </nav>
+      <div class="socials">
+        <a href="#" aria-label="تلگرام">TG</a>
+        <a href="#" aria-label="اینستاگرام">IG</a>
+        <a href="#" aria-label="توییتر">X</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

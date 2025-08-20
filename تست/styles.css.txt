@@ -1,0 +1,160 @@
+:root{
+  --bg: #0b0f16;
+  --bg-alt:#0e1420;
+  --card:#121a28;
+  --text:#e8eef6;
+  --muted:#9fb0c6;
+  --primary:#5b8cff;
+  --primary-600:#4a77e6;
+  --dark:#232a37;
+  --success:#2ecc71;
+  --danger:#ff5c7a;
+  --glow:#6aa2ff55;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+  --container: 1100px;
+  --font: "Vazirmatn", system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family:var(--font);
+  color:var(--text);
+  background:linear-gradient(180deg, var(--bg) 0%, var(--bg-alt) 100%);
+  line-height:1.6;
+}
+
+.container{width:100%; max-width:var(--container); margin-inline:auto; padding:0 20px}
+
+.site-header{
+  position:sticky; top:0; z-index:10;
+  backdrop-filter:saturate(140%) blur(10px);
+  background:linear-gradient(180deg, #0b0f1688 0%, #0b0f1600 100%);
+  border-bottom:1px solid #ffffff16;
+}
+.header-inner{display:flex; align-items:center; justify-content:space-between; padding:14px 0}
+.brand{display:flex; align-items:center; gap:10px; color:var(--text); text-decoration:none; font-weight:700}
+.brand-mark{display:inline-grid; place-items:center; width:28px; height:28px; border-radius:8px; background:var(--primary); color:#fff}
+.brand-name{letter-spacing:.2px}
+
+.nav{display:flex; gap:18px}
+.nav a{color:var(--muted); text-decoration:none; font-weight:500}
+.nav a:hover{color:var(--text)}
+
+.btn{
+  display:inline-flex; align-items:center; justify-content:center;
+  padding:10px 16px; border-radius:10px; border:1px solid transparent;
+  font-weight:700; text-decoration:none; cursor:pointer; transition:.2s ease;
+}
+.btn--primary{background:var(--primary); color:#fff}
+.btn--primary:hover{background:var(--primary-600)}
+.btn--dark{background:var(--dark); color:#fff}
+.btn--dark:hover{filter:brightness(1.1)}
+.btn--ghost{border-color:#ffffff2a; color:var(--text); background:transparent}
+.btn--ghost:hover{background:#ffffff10}
+
+.hero{padding:64px 0 32px}
+.hero-grid{display:grid; grid-template-columns:1.1fr .9fr; gap:28px; align-items:center}
+.hero-copy h1{margin:0 0 12px; font-size: clamp(28px, 4vw, 44px); line-height:1.2}
+.lead{color:var(--muted); margin:0 0 18px; font-size: clamp(16px, 2.2vw, 18px)}
+.cta{display:flex; gap:12px; flex-wrap:wrap; margin:14px 0 10px}
+.trust{display:flex; gap:18px; list-style:none; padding:0; margin:10px 0 0}
+.trust li{color:var(--muted)}
+
+.hero-visual{position:relative}
+.phone-mock{
+  width:min(360px, 90%);
+  aspect-ratio:9/18;
+  border-radius:28px;
+  background:linear-gradient(160deg, #1a2333, #0f1522);
+  border:1px solid #ffffff1a;
+  box-shadow: var(--shadow);
+  margin-inline:auto;
+  position:relative;
+  overflow:hidden;
+}
+.status-bar{height:22px; background:#0b0f16aa; border-bottom:1px solid #ffffff12}
+.screen{padding:14px; display:grid; gap:12px}
+.widget{
+  display:grid; grid-template-columns:20px 1fr; gap:10px; align-items:center;
+  background:#ffffff08; border:1px solid #ffffff12; border-radius:14px; padding:12px;
+}
+.widget .dot{width:12px; height:12px; border-radius:50%; background:var(--primary)}
+.widget .lines{height:10px; background:#ffffff15; border-radius:8px; position:relative}
+.widget .lines::after{content:""; position:absolute; inset:0; transform:scaleX(.55); transform-origin:right; background:#ffffff22; border-radius:8px}
+
+.glow{position:absolute; inset:auto 0 -30px 0; height:120px; filter:blur(40px); background: radial-gradient(60% 60% at 50% 50%, var(--glow), transparent 70%)}
+
+.section{padding:64px 0}
+.section-alt{background:#0d1422}
+.section-title{margin:0 0 22px; font-size: clamp(22px, 3vw, 32px)}
+.muted{color:var(--muted)}
+.small{font-size:12px}
+
+.features-grid{
+  display:grid; grid-template-columns:repeat(3, 1fr); gap:18px;
+}
+.feature{
+  background:var(--card); border:1px solid #ffffff12; border-radius:var(--radius);
+  padding:18px; box-shadow: var(--shadow); transition:transform .15s ease;
+}
+.feature:hover{transform:translateY(-3px)}
+.feature .icon{
+  width:44px; height:44px; display:grid; place-items:center; border-radius:12px;
+  background:#5b8cff22; color:var(--primary); margin-bottom:10px;
+}
+.feature h3{margin:6px 0 6px; font-size:18px}
+.feature p{margin:0; color:var(--muted)}
+
+.screens-grid{
+  display:grid; grid-template-columns:repeat(3, 1fr); gap:18px;
+}
+.shot{margin:0}
+.shot-box{
+  aspect-ratio: 10/16;
+  border-radius:18px;
+  background:
+    radial-gradient(120% 100% at 0% 0%, #5b8cff22 0%, transparent 60%),
+    radial-gradient(120% 100% at 100% 100%, #ff8bb222 0%, transparent 60%),
+    linear-gradient(160deg, #172030, #0f1522);
+  border:1px solid #ffffff12;
+  box-shadow: var(--shadow);
+}
+.shot figcaption{margin-top:10px; color:var(--muted); font-size:14px; text-align:center}
+
+.signup-wrap{
+  display:grid; grid-template-columns:1.2fr .8fr; gap:20px; align-items:center;
+  background:linear-gradient(180deg, #10192a, #0e1423);
+  border:1px solid #ffffff12; border-radius:var(--radius); padding:22px;
+}
+.signup-form{display:flex; gap:10px; flex-wrap:wrap}
+.signup-form input{
+  flex:1 1 240px; padding:12px 14px; border-radius:10px; border:1px solid #ffffff22;
+  color:var(--text); background:#0c1220;
+}
+.signup-form input::placeholder{color:#9fb0c680}
+.form-msg{margin:6px 0 0}
+
+.site-footer{padding:30px 0; border-top:1px solid #ffffff16; background:#0b0f16}
+.footer-grid{display:grid; grid-template-columns:1fr auto auto; gap:14px; align-items:center}
+.foot-nav, .socials{display:flex; gap:14px}
+.foot-nav a, .socials a{color:var(--muted); text-decoration:none}
+.foot-nav a:hover, .socials a:hover{color:var(--text)}
+
+.visually-hidden{
+  position:absolute !important; height:1px; width:1px; overflow:hidden; clip:rect(1px,1px,1px,1px); white-space:nowrap;
+}
+
+/* Responsive */
+@media (max-width: 980px){
+  .hero-grid{grid-template-columns:1fr}
+  .features-grid{grid-template-columns:1fr 1fr}
+  .screens-grid{grid-template-columns:1fr 1fr 1fr}
+  .signup-wrap{grid-template-columns:1fr}
+}
+@media (max-width: 640px){
+  .features-grid{grid-template-columns:1fr}
+  .screens-grid{grid-template-columns:1fr 1fr}
+}
